@@ -6,5 +6,5 @@ https://firebase.google.com/docs/auth/admin/verify-id-tokens
 https://www.youtube.com/watch?v=Pl1rKBnmDkU&t=427s
 https://firebase.google.com/docs/auth/users#the_current_user
 
-#Using firebase tokens with server
+# Using firebase tokens with server
 https://firebase.google.com/docs/auth/admin/verify-id-tokens
