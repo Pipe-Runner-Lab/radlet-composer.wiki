@@ -1,3 +1,6 @@
 # Firebase auth integration
 https://medium.com/flutter-community/flutter-implementing-google-sign-in-71888bca24ed
 https://firebase.google.com/docs/auth/admin/verify-id-tokens
+
+# Keeping user logged in
+https://www.youtube.com/watch?v=Pl1rKBnmDkU&t=427s
