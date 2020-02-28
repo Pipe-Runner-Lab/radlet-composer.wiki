@@ -8,3 +8,6 @@ https://firebase.google.com/docs/auth/users#the_current_user
 
 # Using firebase tokens with server
 https://firebase.google.com/docs/auth/admin/verify-id-tokens
+
+# BLoC pattern
+https://www.youtube.com/watch?v=oxeYeMHVLII
