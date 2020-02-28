@@ -10,4 +10,5 @@ https://firebase.google.com/docs/auth/users#the_current_user
 https://firebase.google.com/docs/auth/admin/verify-id-tokens
 
 # BLoC pattern
-https://www.youtube.com/watch?v=oxeYeMHVLII
+https://www.youtube.com/watch?v=oxeYeMHVLII (basic)  
+https://www.youtube.com/watch?v=LeLrsnHeCZY (advanced)
